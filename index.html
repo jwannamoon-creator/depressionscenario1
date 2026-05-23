@@ -63,5 +63,19 @@
     document.getElementById("scenarioText").textContent = selectedScenario.text;
   </script>
 
+<button onclick="closeWindow()">완료</button>
+
+<script>
+  function closeWindow() {
+    window.close();
+
+    setTimeout(function () {
+      document.getElementById("closeMessage").textContent =
+        "창이 자동으로 닫히지 않으면 브라우저의 뒤로가기 또는 닫기 버튼을 눌러 주세요.";
+    }, 300);
+  }
+</script>
+
+<p id="closeMessage"></p>
 </body>
 </html>
